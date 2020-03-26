@@ -32,7 +32,7 @@ To add a new chart, do the following in the root directory of the repo, and open
 |Community charts include `community:true` in `Charts.yaml`|Required|
 |Chart source is placed under community and stable folders depending on their commercial status|Required|
 |Chart archive is placed under charts folder|Required|
-|Chart includes `minKubeVersion` in `Chart.yaml`|Required|
+|Chart includes `kubeVersion` in `Chart.yaml`|Required|
 |Chart can be installed without cluster admin privileges|Recommended|
 |Chart includes `values.schema.json`|Recommended|
 
