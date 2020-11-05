@@ -58,6 +58,8 @@ Developer Console uses [react-jsonschema-form](https://react-jsonschema-form.rea
 
 * Convert values.yaml of the chart to valid JSON.
 * Use [JSON Schema Generator tool](https://jsonschema.net/home) to generate JSONSchema from chart value JSON.
+* Currently we do not fully support `anyOf` schema in form generation.
+  * From the settings in [JSON Schema Generator tool](https://jsonschema.net/home), select `First (single achema)` from `Array validation` dropdown.
 * Use `default` property in the schema to provide default value for the form field.
   * Example Schema using `default` - 
     ```js
@@ -69,6 +71,7 @@ Developer Console uses [react-jsonschema-form](https://react-jsonschema-form.rea
       "default": 1,
     }
     ```
+* Example property of the schema is not used in the form rendering in any way.
 * Use local definition referencing in the schema to reuse commonly used field schemas.
   * Example schema using referencing - 
   ```json
