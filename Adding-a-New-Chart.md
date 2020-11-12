@@ -36,3 +36,4 @@ To add a new chart, do the following in the root directory of the repo, and open
 |Chart can be installed without cluster admin privileges|Recommended|
 |Chart includes `values.schema.json`|Recommended|
 
+In case of an emergency merge request, please send an email to `helm-catalog-support at redhat.com`. Otherwise please allow 24 hours for the feedback.
